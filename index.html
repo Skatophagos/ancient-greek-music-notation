@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Greek Notation Workbench</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -470,6 +475,8 @@ details>summary::marker{color:var(--lapis)}
 .press-key i{display:inline-block;width:26px;height:14px;border-radius:4px;vertical-align:-2px;margin:0 4px 0 2px;border:1px solid var(--act-line);background:var(--act-bg);font-style:normal}
 .press-key i.on{background:var(--lapis);border-color:var(--lapis)}
 </style>
+</head>
+<body>
 <header class="mast">
   <div class="wrap">
     <div class="masthead">
@@ -3189,3 +3196,6 @@ function init(){
 }
 if(document.fonts&&document.fonts.load){Promise.all([document.fonts.load('20px GrVocal'),document.fonts.load('20px GrInstr'),document.fonts.load('20px Rhythmic')]).finally(init);} else init();
 </script>
+
+</body>
+</html>
